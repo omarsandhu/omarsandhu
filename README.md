@@ -11,15 +11,15 @@ I'm starting my cybersecurity career and building practical skills in **SOC oper
 
 ## Learning in public
 
-I'm documenting hands-on labs, notes, and small projects as I work through them. I aim to explain what I learned, what I tried, and how I would improve it—without overstating experience.
+I'm documenting hands-on labs, notes, and small projects as I work through them. I aim to explain what I learned, what I tried, and how I would improve it without overstating experience.
 
 ## Projects
 
 This section will grow as I publish projects. Planned starting points:
 
-- **Log analysis lab** — investigate sample authentication and system logs
-- **Detection rules** — write and test beginner-friendly detections on safe sample data
-- **Incident investigation notes** — document a lab scenario from alert to findings
+- **Log analysis lab**  investigate sample authentication and system logs
+- **Detection rules**  write and test beginner-friendly detections on safe sample data
+- **Incident investigation notes**  document a lab scenario from alert to findings
 
 ## A little about me
 
